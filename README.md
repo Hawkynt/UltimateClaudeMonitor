@@ -19,6 +19,8 @@
 
 > A real-time monitoring system for Claude Code instances that auto-discovers every running process and tracks token usage, costs and burn rates with intelligent forecasting — account-aware, so shared token limits across processes are respected and rate-limit warnings come early.
 
+![UltimateClaudeMonitor](docs/hero.svg)
+
 ## 🧭 Vision
 
 Several long-running processes sharing one token budget is a situation where per-process numbers tell
